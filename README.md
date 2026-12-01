@@ -46,8 +46,8 @@ All spatial data was projected and mapped using a standard metric coordinate sys
 ---
 
 ## Repository Contents
-* `maps/Himachal_Pradesh_LULC_2023.pdf` — High-resolution vector/raster PDF of the final map layout.
-* `preview/hp_lulc_2023_preview.png` — Raster image preview displayed in this documentation.
+* `Maps/Himachal-Pradesh-LULC-Map.pdf` — High-resolution vector/raster PDF of the final map layout.
+* `Maps/Himachal_Pradesh_LULC_2023.png` — Raster image preview displayed in this documentation.
 
 ---
 
