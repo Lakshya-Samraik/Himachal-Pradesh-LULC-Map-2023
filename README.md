@@ -1,6 +1,6 @@
 # Himachal Pradesh Land Use / Land Cover (LULC) Map — 2023
 
-![Himachal Pradesh LULC 2023 Map](preview/hp_lulc_2023_preview.png)
+![Himachal Pradesh LULC 2023 Map](Himachal_Pradesh_LULC_2023.png)
 
 ## Overview
 This repository contains a cartographic Land Use / Land Cover (LULC) visualization of **Himachal Pradesh, India**, for the year **2023**. The map illustrates the spatial distribution of major ecological, agricultural, urban, and cryospheric zones across the state's diverse Himalayan topography—ranging from the fertile Shivalik foothills and river valleys in the southwest to the high-altitude alpine rangelands, bare rock, and snow-covered peaks in the north and east.
